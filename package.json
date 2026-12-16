@@ -1,0 +1,46 @@
+{
+  "name": "indian-statute-mcp",
+  "version": "1.0.0",
+  "description": "Lightweight zero-dependency Node.js STDIO JSON-RPC 2.0 MCP server with an original engineering reference starter table for core Indian IT Act 2000, DPDP Act 2023, and MSMED Act 2006 compliance sections.",
+  "type": "module",
+  "main": "./src/server.js",
+  "bin": {
+    "indian-statute-mcp": "./bin/indian-statute-mcp.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "glama.json",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node ./bin/indian-statute-mcp.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "stdio",
+    "dpdp-act",
+    "it-act-2000",
+    "msmed-act",
+    "india",
+    "compliance",
+    "legal-rag",
+    "offline"
+  ],
+  "author": "Gurdharam Jeet Singh <kinverylong-ai@users.noreply.github.com>",
+  "license": "MIT",
+  "homepage": "https://www.gurdharam.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kinverylong-ai/indian-statute-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kinverylong-ai/indian-statute-mcp/issues"
+  }
+}
