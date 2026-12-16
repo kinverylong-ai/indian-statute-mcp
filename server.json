@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.kinverylong-ai/indian-statute-mcp",
+  "title": "Indian Statute Compliance Reference MCP",
+  "description": "Zero-dependency Node.js STDIO JSON-RPC 2.0 MCP server exposing lookup tools over 32 original compliance reference summaries for Indian DPDP Act 2023, IT Act 2000, and MSMED Act 2006 (engineering starter, not legal advice).",
+  "version": "1.0.0",
+  "websiteUrl": "https://kinverylong-ai.github.io/indian-statute-mcp/",
+  "repository": {
+    "url": "https://github.com/kinverylong-ai/indian-statute-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "indian-statute-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

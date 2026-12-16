@@ -58,10 +58,18 @@ function spawnMcp() {
   return { send, request, nextResponse, close };
 }
 
-test('glama.json declares valid schema and kinverylong-ai maintainer', () => {
+test('glama.json and server.json declare valid schemas and kinverylong-ai identity', () => {
   const glama = JSON.parse(fs.readFileSync(new URL('../glama.json', import.meta.url), 'utf8'));
   assert.equal(glama.$schema, 'https://glama.ai/mcp/schemas/server.json');
   assert.deepEqual(glama.maintainers, ['kinverylong-ai']);
+
+  const pkg = JSON.parse(fs.readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
+  const server = JSON.parse(fs.readFileSync(new URL('../server.json', import.meta.url), 'utf8'));
+  assert.equal(pkg.mcpName, 'io.github.kinverylong-ai/indian-statute-mcp');
+  assert.equal(server.name, pkg.mcpName);
+  assert.equal(server.version, pkg.version);
+  assert.equal(server.packages[0].registryType, 'npm');
+  assert.equal(server.packages[0].transport.type, 'stdio');
 });
 
 test('STDIO JSON-RPC 2.0 initialize, tools/list, tools/call, and error handling', async () => {
