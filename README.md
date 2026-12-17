@@ -1,5 +1,7 @@
 # indian-statute-mcp
 
+[![kinverylong-ai/indian-statute-mcp MCP server](https://glama.ai/mcp/servers/@kinverylong-ai/indian-statute-mcp/badges/score.svg)](https://glama.ai/mcp/servers/@kinverylong-ai/indian-statute-mcp)
+
 Zero-dependency Node.js STDIO JSON-RPC 2.0 Model Context Protocol (MCP) server exposing structured lookup tools over an original starter reference table for core sections of India's DPDP Act 2023, Information Technology Act 2000, and MSMED Act 2006.
 
 No API keys, no GPU, and no outbound HTTP calls. Everything runs locally over stdin/stdout pipes.
@@ -57,7 +59,7 @@ The `node:test` suite validates `glama.json`, spawns `bin/indian-statute-mcp.js`
 - Ships a compact keyword-indexed starter table (32 summaries), not full bare acts, Supreme Court case law, or state rules. For full document retrieval, swap `src/search.js` for a local `BGE-M3` + `ChromaDB`/`pgvector` backend.
 - Does not implement SSE or HTTP streaming transport; stdio only.
 - Uses newline-delimited JSON-RPC 2.0 over stdin/stdout (protocol version `2024-11-05`).
-- `glama.json` is included for maintainer verification (`kinverylong-ai`). Listing submission to Glama.ai is pending; the Glama badge and link will be added once the live listing URL is verified.
+- `glama.json` is verified and listed on Glama: [glama.ai/mcp/servers/@kinverylong-ai/indian-statute-mcp](https://glama.ai/mcp/servers/@kinverylong-ai/indian-statute-mcp), where users can browse the server's tools, check its quality score, and test it online with [MCP Inspector](https://glama.ai/mcp/inspector).
 
 ## Architecture notes
 
