@@ -1,7 +1,7 @@
 {
   "name": "indian-statute-mcp",
   "mcpName": "io.github.kinverylong-ai/indian-statute-mcp",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Lightweight zero-dependency Node.js STDIO JSON-RPC 2.0 MCP server with an original engineering reference starter table for core Indian IT Act 2000, DPDP Act 2023, and MSMED Act 2006 compliance sections.",
   "type": "module",
   "main": "./src/server.js",
