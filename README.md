@@ -1,5 +1,7 @@
 # indian-statute-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kinverylong-ai-indian-statute-mcp-fa4a665f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-kinverylong-ai-indian-statute-mcp-fa4a665f)
+
 [![kinverylong-ai/indian-statute-mcp MCP server](https://glama.ai/mcp/servers/@kinverylong-ai/indian-statute-mcp/badges/score.svg)](https://glama.ai/mcp/servers/@kinverylong-ai/indian-statute-mcp)
 
 Zero-dependency Node.js STDIO JSON-RPC 2.0 Model Context Protocol (MCP) server exposing structured lookup tools over an original starter reference table for core sections of India's DPDP Act 2023, Information Technology Act 2000, and MSMED Act 2006.
