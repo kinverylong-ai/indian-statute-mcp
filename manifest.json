@@ -1,0 +1,67 @@
+{
+  "manifest_version": "0.3",
+  "name": "indian-statute-mcp",
+  "display_name": "Indian Statute Compliance Reference MCP",
+  "version": "1.1.1",
+  "description": "Zero-dependency local STDIO MCP server for Indian DPDP Act 2023, IT Act 2000, and MSMED Act 2006 starter reference summaries.",
+  "author": {
+    "name": "Gurdharam Jeet Singh (Gurdharam Enterprise)",
+    "email": "gurination1@gmail.com",
+    "url": "https://www.gurdharam.com/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kinverylong-ai/indian-statute-mcp.git"
+  },
+  "homepage": "https://www.gurdharam.com/",
+  "documentation": "https://www.gurdharam.com/blog/dpdp-air-gapped-legal-llm",
+  "support": "https://github.com/kinverylong-ai/indian-statute-mcp/issues",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "stdio",
+    "dpdp-act",
+    "it-act-2000",
+    "msmed-act",
+    "india",
+    "compliance"
+  ],
+  "server": {
+    "type": "node",
+    "entry_point": "bin/indian-statute-mcp.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/bin/indian-statute-mcp.js"
+      ]
+    }
+  },
+  "tools": [
+    {
+      "name": "search_statutory_code",
+      "description": "Search bundled Indian DPDP, IT, and MSMED statute summaries by keyword or section."
+    },
+    {
+      "name": "get_statute_section",
+      "description": "Fetch an exact compliance summary record by act identifier and section number."
+    },
+    {
+      "name": "list_statutes",
+      "description": "List bundled Indian acts, section counts, enforcement notes, and scope disclaimer."
+    },
+    {
+      "name": "get_dpdp_penalty_schedule",
+      "description": "Retrieve DPDP Act 2023 Schedule maximum INR penalty ceilings mapped to sections."
+    }
+  ],
+  "compatibility": {
+    "platforms": [
+      "darwin",
+      "win32",
+      "linux"
+    ],
+    "runtimes": {
+      "node": ">=18.0.0"
+    }
+  }
+}

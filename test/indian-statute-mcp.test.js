@@ -65,11 +65,17 @@ test('glama.json and server.json declare valid schemas and kinverylong-ai identi
 
   const pkg = JSON.parse(fs.readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
   const server = JSON.parse(fs.readFileSync(new URL('../server.json', import.meta.url), 'utf8'));
+  const manifest = JSON.parse(fs.readFileSync(new URL('../manifest.json', import.meta.url), 'utf8'));
   assert.equal(pkg.mcpName, 'io.github.kinverylong-ai/indian-statute-mcp');
   assert.equal(server.name, pkg.mcpName);
   assert.equal(server.version, pkg.version);
-  assert.equal(server.packages[0].registryType, 'npm');
+  assert.ok(server.description.length <= 100);
+  assert.equal(server.packages[0].registryType, 'mcpb');
+  assert.match(server.packages[0].fileSha256, /^[a-f0-9]{64}$/);
   assert.equal(server.packages[0].transport.type, 'stdio');
+  assert.equal(manifest.manifest_version, '0.3');
+  assert.equal(manifest.version, pkg.version);
+  assert.equal(manifest.server.entry_point, 'bin/indian-statute-mcp.js');
 });
 
 test('STDIO JSON-RPC 2.0 initialize, tools/list, tools/call, and error handling', async () => {
